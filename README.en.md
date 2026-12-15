@@ -28,7 +28,7 @@
 - 🪟 Desktops & editors: endlessly reinstalling tiling window managers and Wayland setups; rotating between Neovim / Helix / Vim / Emacs
 - ⌨️ Keyboards too: from QMK / VIA remaps down to ZMK device trees
 - 🔧 Hands-on: electronics DIY (soldering iron, multimeter, microcontrollers), electrical and interior work on an old Mazda, and turning retired Android phones into always-on boxes by rewiring them for direct power — all filmed for Douyin
-- 🏀 Off the screen: basketball and pool, played often if not competitively. Angles, force and touch are the same pleasure as tuning a car or laying out a keymap
+- 🏀 Off the screen: basketball, pool, badminton and swimming
 - 📜 The other half of the desk: Chinese medicine, Chinese classics and history
 - 🎵 In hand: erhu and dizi (bamboo flute)
 - 💬 Ask me about: Nix / nix-darwin, NAS (Arch / WinNAS / MacNAS) & self-hosting, OpenWrt / ImmortalWrt soft routers & hardware mods, tiling WMs & dotfiles, Neovim / Lua config, keyboard firmware, Shopify themes (Liquid), frontend engineering, Lark + RPA automation, automotive electrics & mods
