@@ -23,11 +23,11 @@
 - 🔭 Currently building **Agent Skills** — handing well-defined but tedious work to agents. First one is [video-post-skills](https://github.com/kenis1108/video-post-skills): it writes narration against the actual footage, aligns every line to its own shot, and burns in subtitles without touching a single frame
 - 🌱 Learning **Rust**, which turned into [anki-tui](https://github.com/kenis1108/anki-tui) — a terminal Anki client running Anki's official scheduler with AnkiWeb sync
 - 🧰 Everything runs on **Nix**: NixOS / Arch on laptops, nix-darwin on the Mac, dotfiles fully Nix-managed, plus my own [NUR package set](https://github.com/kenis1108/nur-packages)
-- 🗄 NAS & self-hosting: one NAS at home running Immich and Samba shares; containers moved from Docker to Rootless Podman; compose files live in [all-in-docker-compose](https://github.com/kenis1108/all-in-docker-compose)
+- 🗄 No off-the-shelf NAS OS: **Arch** is the NAS, and I also play with WinNAS / MacNAS — Windows and macOS boxes turned into storage nodes. Immich and Samba shares run on it, containers moved from Docker to Rootless Podman, compose files in [all-in-docker-compose](https://github.com/kenis1108/all-in-docker-compose)
 - 🪟 Desktops & editors: endlessly reinstalling tiling window managers and Wayland setups; rotating between Neovim / Helix / Vim / Emacs
 - ⌨️ Keyboards too: from QMK / VIA remaps down to ZMK device trees
 - 🔧 Hands-on: electronics DIY (soldering iron, multimeter, microcontrollers) plus electrical and interior work on an old Mazda, filmed for Douyin
-- 💬 Ask me about: Nix / nix-darwin, NAS & self-hosting, tiling WMs & dotfiles, Neovim / Lua config, keyboard firmware, Shopify themes (Liquid), frontend engineering, Lark + RPA automation, automotive electrics & mods
+- 💬 Ask me about: Nix / nix-darwin, NAS (Arch / WinNAS / MacNAS) & self-hosting, tiling WMs & dotfiles, Neovim / Lua config, keyboard firmware, Shopify themes (Liquid), frontend engineering, Lark + RPA automation, automotive electrics & mods
 
 ### 🛠 Skills & Tools
 
@@ -43,6 +43,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" alt="NixOS" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" alt="archlinux" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" alt="macOS" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" alt="angular" width="40" height="40"/>
