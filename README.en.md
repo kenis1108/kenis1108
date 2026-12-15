@@ -24,7 +24,7 @@
 - 🌱 Learning **Rust**, which turned into [anki-tui](https://github.com/kenis1108/anki-tui) — a terminal Anki client running Anki's official scheduler with AnkiWeb sync
 - 🧰 Everything runs on **Nix**: NixOS / Arch on laptops, nix-darwin on the Mac, dotfiles fully Nix-managed, plus my own [NUR package set](https://github.com/kenis1108/nur-packages)
 - 🗄 No off-the-shelf NAS OS: **Arch** is the NAS, and I also play with WinNAS / MacNAS — Windows and macOS boxes turned into storage nodes. Immich and Samba shares run on it, containers moved from Docker to Rootless Podman, compose files in [all-in-docker-compose](https://github.com/kenis1108/all-in-docker-compose)
-- 🌐 The network is mine too: a soft router as the main gateway running **ImmortalWrt**, an **OpenWrt** fork, with DNS, routing rules and port tunnelling configured by hand instead of trusting the ISP box
+- 🌐 The network is mine too: a soft router as the main gateway running **ImmortalWrt**, an **OpenWrt** fork — DNS, traffic splitting, port tunnelling and outbound proxy
 - 🪟 Desktops & editors: endlessly reinstalling tiling window managers and Wayland setups; rotating between Neovim / Helix / Vim / Emacs
 - ⌨️ Keyboards too: from QMK / VIA remaps down to ZMK device trees
 - 🔧 Hands-on: electronics DIY (soldering iron, multimeter, microcontrollers), electrical and interior work on an old Mazda, and turning retired Android phones into always-on boxes by rewiring them for direct power — all filmed for Douyin
