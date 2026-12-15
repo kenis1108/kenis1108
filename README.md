@@ -24,7 +24,7 @@
 - 🌱 在摸 **Rust**，顺手写了 [anki-tui](https://github.com/kenis1108/anki-tui)：终端里的 Anki，直接跑官方调度器和 AnkiWeb 同步
 - 🧰 环境全靠 **Nix** 管：笔记本 NixOS / Arch，Mac 上跑 nix-darwin，dotfiles 全套 Nix 化，自己维护 [NUR 包集](https://github.com/kenis1108/nur-packages)
 - 🗄 NAS 不买成品：直接用 **Arch** 当 NAS，另外还玩 WinNAS / MacNAS 这类把 Windows、macOS 当存储节点的路子。上面跑 Immich 相册和 Samba 共享，容器从 Docker 迁到了 Rootless Podman，compose 全在 [all-in-docker-compose](https://github.com/kenis1108/all-in-docker-compose)
-- 🌐 网络也自己搭：软路由当主路由，系统用的是基于 **OpenWrt** 的 **ImmortalWrt**，DNS、分流、内网穿透、科学上网
+- 🌐 网络自己搭：软路由当主路由，系统用的是基于 **OpenWrt** 的 **ImmortalWrt**，DNS、分流、内网穿透、科学上网
 - 🪟 桌面与编辑器：Linux 平铺窗口管理器 + Wayland 配置反复重装；Neovim / Helix / Vim / Emacs 换着用
 - ⌨️ 手感也归自己：机械键盘从 QMK / VIA 改键改到 ZMK 设备树
 - 🔧 手上活：电子 DIY（电烙铁、万用表、单片机）、拆老马自达的电路和内饰、闲置安卓手机拆电池改直供电当常驻小机器——这些都拍成视频发抖音
