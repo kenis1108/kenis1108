@@ -3,6 +3,10 @@
 </h1>
 
 <p align="center">
+  <b>中文</b> | <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=kenis1108&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="kenis1108" />
 </p>
 
