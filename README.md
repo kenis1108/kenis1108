@@ -16,46 +16,47 @@
 
 ### 🚀 About Me
 
-- 🔭 我目前正在研究 [您的项目名称]
-- 🌱 我正在学习 [技术/框架名称]
-- 👯 我希望能在 [领域/项目] 上进行合作
-- 💬 欢迎向我咨询关于 [您的专长领域] 的问题
+- 🔭 现在主要在写 **Agent Skills**：把「步骤清楚但琐碎」的活交给 agent 干。第一个是 [video-post-skills](https://github.com/kenis1108/video-post-skills) —— 给已经剪好的视频按画面写口播、逐句对轴、压字幕，画面一个字不动
+- 🌱 在摸 **Rust**，顺手写了 [anki-tui](https://github.com/kenis1108/anki-tui)：终端里的 Anki，直接跑官方调度器和 AnkiWeb 同步
+- 🧰 日常用 **Nix / Arch** 管机器，dotfiles 全套 Nix 化，自己维护 [NUR 包集](https://github.com/kenis1108/nur-packages)
+- 💬 可以问我：Nix / Arch 踩坑、Shopify 主题（Liquid）、前端工程化、飞书 + RPA 自动化、跨境电商发货
 
 ### 🛠 技能和工具
-
-<!-- <div align="center">
-  <img src="https://img.shields.io/badge/-Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
-</div> -->
 
 <p align="left">
   <img src="https://t1.gstatic.com/faviconV2?client=SOCIAL&type=FAVICON&fallback_opts=TYPE,SIZE,URL&url=https://pagkit.com/shopify-theme-code-explained/&size=64" alt="shopify" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" alt="lua" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" alt="neovim" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" alt="NixOS" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" alt="archlinux" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="ubuntu" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" alt="antd" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original-wordmark.svg" alt="vue3" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" alt="angular" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original-wordmark.svg" alt="vue3" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/electron/electron-original.svg" alt="electron" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/puppeteer/puppeteer-original.svg" alt="puppeteer" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/heroku/heroku-original.svg" alt="heroku" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" alt="cloudflare" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitpod/gitpod-original.svg" alt="gitpod" width="40" height="40"/>
 </p>
+
+### 🧪 挑几个项目
+
+| 项目 | 是什么 | 栈 |
+|---|---|---|
+| [wslcwin.nvim](https://github.com/kenis1108/wslcwin.nvim) | WSL 里 yank 自动同步到 Windows 剪贴板，中文不乱码，零配置 | Lua |
+| [anki-tui](https://github.com/kenis1108/anki-tui) | 终端里的 Anki：官方调度器、卡片增删改查、AnkiWeb 双向同步 | Rust · ratatui |
+| [video-post-skills](https://github.com/kenis1108/video-post-skills) | 给剪好的成片配口播 + 字幕的 Agent Skill，支持音色克隆与逐句对轴 | Python · ffmpeg |
+| [nur-packages](https://github.com/kenis1108/nur-packages) | 自己的 NUR 包集 | Nix |
+| [pdd-auto-ship-rpa](https://github.com/kenis1108/pdd-auto-ship-rpa) | 拼多多自动发货：没 API 就走 RPA | Python |
+| [all-in-docker-compose](https://github.com/kenis1108/all-in-docker-compose) | 自建服务的 compose 合集 | Docker |
 
 ### 📊 GitHub Statistics
 
@@ -70,4 +71,4 @@
 
 ### ⚡ Interesting fact
 
-- [分享一个关于您的有趣事实]
+- 白天写前端和自动化，晚上拆一台老马自达，把过程拍成视频——两个爱好最后在 [video-post-skills](https://github.com/kenis1108/video-post-skills) 里撞上了。
