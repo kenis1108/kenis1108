@@ -18,9 +18,11 @@
 
 - 🔭 现在主要在写 **Agent Skills**：把「步骤清楚但琐碎」的活交给 agent 干。第一个是 [video-post-skills](https://github.com/kenis1108/video-post-skills) —— 给已经剪好的视频按画面写口播、逐句对轴、压字幕，画面一个字不动
 - 🌱 在摸 **Rust**，顺手写了 [anki-tui](https://github.com/kenis1108/anki-tui)：终端里的 Anki，直接跑官方调度器和 AnkiWeb 同步
-- 🧰 日常用 **Nix / Arch** 管机器，dotfiles 全套 Nix 化，自己维护 [NUR 包集](https://github.com/kenis1108/nur-packages)
-- 🔧 也拆车：老马自达的电路、内饰、导航一体机自己动手改，过程拍成视频发抖音
-- 💬 可以问我：Nix / Arch 踩坑、Shopify 主题（Liquid）、前端工程化、飞书 + RPA 自动化、跨境电商发货、汽车电路与改装
+- 🧰 环境全靠 **Nix** 管：笔记本 NixOS / Arch，Mac 上跑 nix-darwin，dotfiles 全套 Nix 化，自己维护 [NUR 包集](https://github.com/kenis1108/nur-packages)
+- 🪟 桌面与编辑器：Linux 平铺窗口管理器 + Wayland 配置反复重装；Neovim / Helix / Vim / Emacs 换着用
+- ⌨️ 手感也归自己：机械键盘从 QMK / VIA 改键改到 ZMK 设备树
+- 🔧 手上活：电子 DIY（电烙铁、万用表、单片机）+ 拆老马自达的电路和内饰，过程拍成视频发抖音
+- 💬 可以问我：Nix / nix-darwin、平铺窗口管理器与 dotfiles、Neovim / Lua 配置、机械键盘固件、Shopify 主题（Liquid）、前端工程化、飞书 + RPA 自动化、汽车电路与改装
 
 ### 🛠 技能和工具
 
@@ -32,9 +34,10 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" alt="lua" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/neovim/neovim-original.svg" alt="neovim" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vim/vim-original.svg" alt="vim" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nixos/nixos-original.svg" alt="NixOS" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" alt="archlinux" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="ubuntu" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" alt="macOS" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" alt="angular" width="40" height="40"/>
@@ -45,7 +48,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/puppeteer/puppeteer-original.svg" alt="puppeteer" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cloudflare/cloudflare-original.svg" alt="cloudflare" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gitpod/gitpod-original.svg" alt="gitpod" width="40" height="40"/>
 </p>
 
 ### 🧪 挑几个项目
