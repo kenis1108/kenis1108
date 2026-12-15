@@ -24,10 +24,11 @@
 - 🌱 在摸 **Rust**，顺手写了 [anki-tui](https://github.com/kenis1108/anki-tui)：终端里的 Anki，直接跑官方调度器和 AnkiWeb 同步
 - 🧰 环境全靠 **Nix** 管：笔记本 NixOS / Arch，Mac 上跑 nix-darwin，dotfiles 全套 Nix 化，自己维护 [NUR 包集](https://github.com/kenis1108/nur-packages)
 - 🗄 NAS 不买成品：直接用 **Arch** 当 NAS，另外还玩 WinNAS / MacNAS 这类把 Windows、macOS 当存储节点的路子。上面跑 Immich 相册和 Samba 共享，容器从 Docker 迁到了 Rootless Podman，compose 全在 [all-in-docker-compose](https://github.com/kenis1108/all-in-docker-compose)
+- 🌐 网络也自己搭：软路由当主路由，DNS、分流、内网穿透全自己配，不靠运营商那台盒子
 - 🪟 桌面与编辑器：Linux 平铺窗口管理器 + Wayland 配置反复重装；Neovim / Helix / Vim / Emacs 换着用
 - ⌨️ 手感也归自己：机械键盘从 QMK / VIA 改键改到 ZMK 设备树
-- 🔧 手上活：电子 DIY（电烙铁、万用表、单片机）+ 拆老马自达的电路和内饰，过程拍成视频发抖音
-- 💬 可以问我：Nix / nix-darwin、NAS（Arch / WinNAS / MacNAS）与自建服务、平铺窗口管理器与 dotfiles、Neovim / Lua 配置、机械键盘固件、Shopify 主题（Liquid）、前端工程化、飞书 + RPA 自动化、汽车电路与改装
+- 🔧 手上活：电子 DIY（电烙铁、万用表、单片机）、拆老马自达的电路和内饰、闲置安卓手机拆电池改直供电当常驻小机器——这些都拍成视频发抖音
+- 💬 可以问我：Nix / nix-darwin、NAS（Arch / WinNAS / MacNAS）与自建服务、软路由与硬件改造、平铺窗口管理器与 dotfiles、Neovim / Lua 配置、机械键盘固件、Shopify 主题（Liquid）、前端工程化、飞书 + RPA 自动化、汽车电路与改装
 
 ### 🛠 技能和工具
 
@@ -44,6 +45,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/archlinux/archlinux-original.svg" alt="archlinux" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apple/apple-original.svg" alt="macOS" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/windows11/windows11-original.svg" alt="Windows" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" alt="angular" width="40" height="40"/>
