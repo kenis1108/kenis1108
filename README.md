@@ -19,7 +19,8 @@
 - 🔭 现在主要在写 **Agent Skills**：把「步骤清楚但琐碎」的活交给 agent 干。第一个是 [video-post-skills](https://github.com/kenis1108/video-post-skills) —— 给已经剪好的视频按画面写口播、逐句对轴、压字幕，画面一个字不动
 - 🌱 在摸 **Rust**，顺手写了 [anki-tui](https://github.com/kenis1108/anki-tui)：终端里的 Anki，直接跑官方调度器和 AnkiWeb 同步
 - 🧰 日常用 **Nix / Arch** 管机器，dotfiles 全套 Nix 化，自己维护 [NUR 包集](https://github.com/kenis1108/nur-packages)
-- 💬 可以问我：Nix / Arch 踩坑、Shopify 主题（Liquid）、前端工程化、飞书 + RPA 自动化、跨境电商发货
+- 🔧 也拆车：老马自达的电路、内饰、导航一体机自己动手改，过程拍成视频发抖音
+- 💬 可以问我：Nix / Arch 踩坑、Shopify 主题（Liquid）、前端工程化、飞书 + RPA 自动化、跨境电商发货、汽车电路与改装
 
 ### 🛠 技能和工具
 
@@ -60,9 +61,10 @@
 
 ### 📊 GitHub Statistics
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=kenis1108&include_all_commits=true)](https://github-stats-extended.vercel.app/api?username=kenis1108&include_all_commits=true)
-
-![](https://github-stats-extended.vercel.app/api/top-langs?username=kenis1108&langs_count=4&hide_values=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kenis1108&show_icons=true&include_all_commits=true&locale=cn&hide_border=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kenis1108&layout=compact&langs_count=6&locale=cn&hide_border=true" alt="Top Langs" height="165" />
+</p>
 
 ### 📫 Contact me
 
