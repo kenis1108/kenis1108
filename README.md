@@ -28,8 +28,6 @@
 - 🪟 桌面与编辑器：Linux 平铺窗口管理器 + Wayland 配置反复重装；Neovim / Helix / Vim / Emacs 换着用
 - ⌨️ 手感也归自己：机械键盘从 QMK / VIA 改键改到 ZMK 设备树
 - 🔧 手上活：电子 DIY（电烙铁、万用表、单片机）、拆老马自达的电路和内饰、闲置安卓手机拆电池改直供电当常驻小机器——这些都拍成视频发抖音
-- 📜 书桌另一半：中医、国学经典、历史
-- 🎵 手上的乐器：二胡和竹笛
 - 💬 可以问我：Nix / nix-darwin、NAS（Arch / WinNAS / MacNAS）与自建服务、OpenWrt / ImmortalWrt 软路由与硬件改造、平铺窗口管理器与 dotfiles、Neovim / Lua 配置、机械键盘固件、Shopify 主题（Liquid）、前端工程化、飞书 + RPA 自动化、汽车电路与改装
 
 ### 🛠 技能和工具
@@ -85,5 +83,7 @@
 
 ### ⚡ Interesting fact
 
-- 白天写前端和自动化，晚上拆一台老马自达，把过程拍成视频——两个爱好最后在 [video-post-skills](https://github.com/kenis1108/video-post-skills) 里撞上了
-- 不插电的时候：篮球、台球、羽毛球、游泳
+- 🏀 不插电的时候：篮球、台球、羽毛球、游泳
+- 📜 书桌另一半：中医、国学经典、历史
+- 🎵 手上的乐器：二胡和竹笛
+- 白天写前端和自动化，晚上拆一台老马自达，把过程拍成视频——两个爱好最后在 [video-post-skills](https://github.com/kenis1108/video-post-skills) 里撞上了。
