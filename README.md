@@ -32,13 +32,6 @@
 - 🎵 手上的乐器：二胡和竹笛
 - 💬 可以问我：Nix / nix-darwin、NAS（Arch / WinNAS / MacNAS）与自建服务、OpenWrt / ImmortalWrt 软路由与硬件改造、平铺窗口管理器与 dotfiles、Neovim / Lua 配置、机械键盘固件、Shopify 主题（Liquid）、前端工程化、飞书 + RPA 自动化、汽车电路与改装
 
-### 🏀 不插电的时候
-
-- 篮球
-- 台球
-- 羽毛球
-- 游泳
-
 ### 🛠 技能和工具
 
 <p align="left">
@@ -92,4 +85,5 @@
 
 ### ⚡ Interesting fact
 
-- 白天写前端和自动化，晚上拆一台老马自达，把过程拍成视频——两个爱好最后在 [video-post-skills](https://github.com/kenis1108/video-post-skills) 里撞上了。
+- 白天写前端和自动化，晚上拆一台老马自达，把过程拍成视频——两个爱好最后在 [video-post-skills](https://github.com/kenis1108/video-post-skills) 里撞上了
+- 不插电的时候：篮球、台球、羽毛球、游泳

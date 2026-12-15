@@ -32,13 +32,6 @@
 - 🎵 In hand: erhu and dizi (bamboo flute)
 - 💬 Ask me about: Nix / nix-darwin, NAS (Arch / WinNAS / MacNAS) & self-hosting, OpenWrt / ImmortalWrt soft routers & hardware mods, tiling WMs & dotfiles, Neovim / Lua config, keyboard firmware, Shopify themes (Liquid), frontend engineering, Lark + RPA automation, automotive electrics & mods
 
-### 🏀 Off the screen
-
-- Basketball
-- Pool
-- Badminton
-- Swimming
-
 ### 🛠 Skills & Tools
 
 <p align="left">
@@ -92,4 +85,5 @@
 
 ### ⚡ Interesting fact
 
-- Days are frontend and automation, nights are an old Mazda taken apart on camera — both hobbies collided in [video-post-skills](https://github.com/kenis1108/video-post-skills).
+- Days are frontend and automation, nights are an old Mazda taken apart on camera — both hobbies collided in [video-post-skills](https://github.com/kenis1108/video-post-skills)
+- Off the screen: basketball, pool, badminton and swimming
